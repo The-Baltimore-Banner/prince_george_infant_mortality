@@ -12,18 +12,18 @@
 
 ## Overview
 
-<a id="data">The data and analysis in this repository is for The Baltimore Banner's story on infant deaths in Prince George's County, Maryland.</a>
+<p id="data">The data and analysis in this repository is for The Baltimore Banner's story on infant deaths in Prince George's County, Maryland.</p>
 
 
 ## Methodology
 
-<a id="limitations">The Banner analyzed county-level infant mortality data from 2020-2024 obtained from the Centers for Disease Control and Prevention. The dataset included infant deaths and live births in 345 counties across the country, including Prince George’s County. The CDC did not release data for counties where one to nine deaths were reported in that five-year time frame. The agency’s other suppression criteria can be found here. 
+<p id="limitations">The Banner analyzed county-level infant mortality data from 2020-2024 obtained from the Centers for Disease Control and Prevention. The dataset included infant deaths and live births in 345 counties across the country, including Prince George’s County. The CDC did not release data for counties where one to nine deaths were reported in that five-year time frame. The agency’s other suppression criteria can be found here. 
 
 The infant mortality rate is defined as the number of infant deaths per 1,000 live births; stillbirths are not included in infant mortality statistics. Babies who are born alive but do not live to see their first birthday are counted as infant deaths in the data. 
 
 In order to analyze the relationship between race, income and infant mortality, The Banner pulled race and ethnicity data on the county level from the U.S. Census Bureau’s 2020-2024 American Community Survey. Black and white as referenced in the story refers to non-Hispanic Black and non-Hispanic white individuals. The Banner also analyzed county-level median household income data from the ACS to determine the typical level of affluence in each county.
 
-To understand differences in household income by race in each county, The Banner analyzed Integrated Public Use Microdata Series samples for 2020-2024 from the University of Minnesota, which sources the data from the Census Bureau. This data is used to generate median household incomes at the county level for non-Hispanic Black and non-Hispanic white residents, using a methodology developed by the Urban Institute. Researchers from the Urban Institute reviewed The Banner’s re-creation of their methods. 
+To understand differences in household income by race in each county, The Banner analyzed Integrated Public Use Microdata Series samples for 2020-2024 from the University of Minnesota, which sources the data from the Census Bureau. This data is used to generate median household incomes at the county level for non-Hispanic Black and non-Hispanic white residents, using a methodology developed by the Urban Institute. 
 
 Infant mortality rates by race are based on maternal race and ethnicity characteristics reported by the CDC. 
 
@@ -34,8 +34,7 @@ To estimate how many parents were leaving their home counties to give birth, The
 The Banner worked with the HSCRC to develop criteria to identify all records associated with patients giving birth. The data includes each patient’s county of residence, which The Banner compared with the county where the patient received hospital care. Each hospital’s address was sourced from Maryland’s Open Data Portal. If a patient was treated at multiple hospitals and left their home county for care at any point, that is considered an instance of outmigration in The Banner’s analysis. The analysis does not capture Maryland patients who sought care outside the state’s borders, including in Washington, D.C. 
 
 In order to dig deeper into infant mortality rates in Prince George’s County, The Banner requested ZIP code-level infant mortality data from the Maryland Department of Health’s Vital Statistics Administration, which maintains birth and death records for state residents. The Banner requested data covering 2014-2024 to minimize suppression. The state health department also suppresses data for geographic areas where one to nine infants died during the requested period. This data was then analyzed in conjunction with income data on the ZIP Code Tabulation Area level from the Census Bureau, as well as Prince George’s County Council district maps.
-</a>
-
+</p>
 
 ## License
 
