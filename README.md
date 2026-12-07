@@ -11,7 +11,7 @@
 
 ## Overview
 
-<a id="overview"></a>The data and analysis in this repository is for The Baltimore Banner's story on infant deaths in Prince George's County, Maryland.</p>
+<a id="overview"></a>The data and analysis in this repository is for The Baltimore Banner's <a href='https://www.thebanner.com/community/public-health/prince-georges-county-infant-mortality-HMEKDD34U5EP5MRRSLZOTOHRCI/'>story</a> on infant deaths in Prince George's County, Maryland.</p>
 
 
 ## Methodology
