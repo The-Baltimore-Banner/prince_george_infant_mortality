@@ -37,7 +37,7 @@ In order to dig deeper into infant mortality rates in Prince George’s County, 
 
 ## Data
 
-<a id="data"></a>Data from CDC Wonder, the Census Bureau, IPUMS and the Maryland Department of Health Vital Statistics Administration are all available in the data folder. State hospital records are not, in accordance with the The Banner's data use agreement with the HSCRC.
+<a id="data"></a>Data from CDC Wonder, the Census Bureau and the Maryland Department of Health Vital Statistics Administration are all available in the data folder. IPUMS data is too large to upload here, but instructions for generating the extract and available in the releavnt notebook. State hospital records are not, in accordance with the The Banner's data use agreement with the HSCRC.
 
 ## License
 
