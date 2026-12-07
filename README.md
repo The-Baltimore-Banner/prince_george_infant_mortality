@@ -3,9 +3,8 @@
 ### by [Kasturi Pananjady](mailto:kasturi.pananjady@thebanner.com)
 
 - [Overview](#overview)
-- [Data](#data)
 - [Methodology](#method)
-- [Limitations](#limitations)
+- [Data] (#data)
 - [License](#license)
 
 <a id="overview"></a>
@@ -17,7 +16,7 @@
 
 ## Methodology
 
-<p id="limitations">The Banner analyzed county-level infant mortality data from 2020-2024 obtained from the Centers for Disease Control and Prevention. The dataset included infant deaths and live births in 345 counties across the country, including Prince George’s County. The CDC did not release data for counties where one to nine deaths were reported in that five-year time frame. The agency’s other suppression criteria can be found here. 
+<p id="limitations">The Banner analyzed county-level infant mortality data from 2020-2024 obtained from the Centers for Disease Control and Prevention. The dataset included infant deaths and live births in 345 counties across the country, including Prince George’s County. The CDC did not release data for counties where one to nine deaths were reported in that five-year time frame. The agency’s other suppression criteria can be found <a href='https://wonder.cdc.gov/wonder/help/lbd-expanded.html'>here</a>. 
 
 The infant mortality rate is defined as the number of infant deaths per 1,000 live births; stillbirths are not included in infant mortality statistics. Babies who are born alive but do not live to see their first birthday are counted as infant deaths in the data. 
 
@@ -35,6 +34,10 @@ The Banner worked with the HSCRC to develop criteria to identify all records ass
 
 In order to dig deeper into infant mortality rates in Prince George’s County, The Banner requested ZIP code-level infant mortality data from the Maryland Department of Health’s Vital Statistics Administration, which maintains birth and death records for state residents. The Banner requested data covering 2014-2024 to minimize suppression. The state health department also suppresses data for geographic areas where one to nine infants died during the requested period. This data was then analyzed in conjunction with income data on the ZIP Code Tabulation Area level from the Census Bureau, as well as Prince George’s County Council district maps.
 </p>
+
+## Data
+
+Data from CDC Wonder, the Census Bureau, IPUMS and the Maryland Department of Health Vital Statistics Administration are all available in the data folder. State hospital records are not, in accordance with the The Banner's data use agreement with the HSCRC.
 
 ## License
 
