@@ -1,0 +1,60 @@
+"Notes"	"County"	"County Code"	"Year of Death"	"Year of Death Code"	Deaths	Births	Death Rate
+	"Baltimore city, MD"	"24510"	"2007"	"2007"	108	9712	11.12
+	"Baltimore city, MD"	"24510"	"2008"	"2008"	130	9899	13.13
+	"Baltimore city, MD"	"24510"	"2009"	"2009"	127	9544	13.31
+	"Baltimore city, MD"	"24510"	"2010"	"2010"	102	8956	11.39
+	"Baltimore city, MD"	"24510"	"2011"	"2011"	93	8894	10.46
+	"Baltimore city, MD"	"24510"	"2012"	"2012"	85	9122	9.32
+	"Baltimore city, MD"	"24510"	"2013"	"2013"	94	8836	10.64
+	"Baltimore city, MD"	"24510"	"2014"	"2014"	93	8869	10.49
+	"Baltimore city, MD"	"24510"	"2015"	"2015"	72	8660	8.31
+	"Baltimore city, MD"	"24510"	"2016"	"2016"	71	8504	8.35
+	"Baltimore city, MD"	"24510"	"2017"	"2017"	69	7941	8.69
+	"Baltimore city, MD"	"24510"	"2018"	"2018"	63	7681	8.20
+	"Baltimore city, MD"	"24510"	"2019"	"2019"	68	7707	8.82
+	"Baltimore city, MD"	"24510"	"2020"	"2020"	77	7403	10.40
+	"Baltimore city, MD"	"24510"	"2021"	"2021"	54	7233	7.47
+	"Baltimore city, MD"	"24510"	"2022"	"2022"	67	7259	9.23
+	"Baltimore city, MD"	"24510"	"2023"	"2023"	60	6696	8.96
+	"Baltimore city, MD"	"24510"	"2024"	"2024"	54	7014	7.70
+"Total"	"Baltimore city, MD"	"24510"			1488	149930	9.92
+"Total"					1488	149930	9.92
+"---"
+"Dataset: Linked Birth / Infant Death Records, 2007-2024"
+"Query Parameters:"
+"States: Baltimore city, MD (24510)"
+"Group By: County; Year of Death"
+"Show Totals: True"
+"Show Zero Values: False"
+"Show Suppressed: False"
+"Calculate Rates Per: 1,000"
+"---"
+"Help: See http://wonder.cdc.gov/wonder/help/lbd.html for more information."
+"---"
+"Query Date: Dec 2, 2026 9:53:35 PM"
+"---"
+"Suggested Citation: Centers for Disease Control and Prevention, National Center for Health Statistics. National Vital Statistics"
+"System, Linked Birth / Infant Deaths on CDC WONDER Online Database. Data are from the Linked Birth / Infant Deaths Records"
+"2007-2024, as compiled from data provided by the 57 vital statistics jurisdictions through the Vital Statistics Cooperative"
+"Program. Accessed at http://wonder.cdc.gov/lbd-current.html on Dec 2, 2026 9:53:35 PM"
+"---"
+Caveats:
+"1. Infant deaths are weighted so numbers may not exactly add to totals due to rounding. More information:"
+"http://wonder.cdc.gov/wonder/help/lbd.html#WeightFactors-Totals."
+"2. Note that there may be slight differences in the number of infant deaths when comparing the Linked Birth / Death Records to"
+"the other vital statistics. More information: http://wonder.cdc.gov/wonder/help/lbd.html#Weight Factors."
+"3. County-level data are shown only for counties with populations of 250,000 persons or more. Data for all counties with fewer"
+"than 250,000 persons within a state are combined together under the label ""Unidentified Counties."""
+"4. The independent city of Baltimore, Maryland (FIPS code 24510) is reported separately from Baltimore county (FIPS code 24005)."
+"5. As a result of population changes the following counties do not have data available for all years.<br/> Before 2014 the data"
+"for the following counties was recoded to the ""Unidentified Counties"" category within the state of the county because they did"
+"not meet minimum population standards. Pinal County, AZ (04021); Marin County, CA (06041); Merced County, CA (06047); Placer"
+"County, CA (06061); San Luis Obispo County, CA (06079); Douglas County, CO (08035); Weld County, CO (08123); Lake County, FL"
+"(12069); Leon County, FL (12073); Osceola County, FL (12097); St. Lucie County, FL (12111); Chatham County, GA (13051); Clayton"
+"County, GA (13063); Hamilton County, IN (18057); Howard County, MD (24027); Kalamazoo County, MI (26077); Ottawa County, MI"
+"(26139); Greene County, MO (29077); Durham County, NC (37063); Cleveland County, OK (40027); Horry County, SC (45051); Lexington"
+"County, SC (45063); Rutherford County, TN (47149); Bell County, TX (48027); Brazoria County, TX (48039); Lubbock County, TX"
+"(48303); Webb County, TX (48479); Williamson County, TX (48491); Davis County, UT (49011); Loudoun County, VA (51107); Kitsap"
+"County, WA (53035); Thurston County, WA (53067). <br/> After 2013 the data for the following counties was recoded to the"
+"""Unidentified Counties"" category within the state of the county because they did not meet minimum population standards. Hinds"
+"County, MS (28049); Mahoning County, OH (39099)."

@@ -1,0 +1,346 @@
+"Notes"	"County"	"County Code"	Deaths	Births	Death Rate
+	"Jefferson County, AL"	"01073"	325	39479	8.23
+	"Madison County, AL"	"01089"	124	22371	5.54
+	"Mobile County, AL"	"01097"	207	25234	8.20
+	"Unidentified Counties, AL"	"01999"	1426	202558	7.04
+	"Anchorage Borough, AK"	"02020"	107	17998	5.95
+	"Unidentified Counties, AK"	"02999"	198	28155	7.03
+	"Maricopa County, AZ"	"04013"	1385	251624	5.50
+	"Pima County, AZ"	"04019"	245	49608	4.94
+	"Pinal County, AZ"	"04021"	144	25629	5.62
+	"Unidentified Counties, AZ"	"04999"	394	63356	6.22
+	"Pulaski County, AR"	"05119"	240	24474	9.81
+	"Unidentified Counties, AR"	"05999"	1184	152872	7.75
+	"Alameda County, CA"	"06001"	287	83081	3.45
+	"Contra Costa County, CA"	"06013"	188	57308	3.28
+	"Fresno County, CA"	"06019"	380	68078	5.58
+	"Kern County, CA"	"06029"	346	61178	5.66
+	"Los Angeles County, CA"	"06037"	1835	471399	3.89
+	"Marin County, CA"	"06041"	25	10854	2.30
+	"Merced County, CA"	"06047"	90	18857	4.77
+	"Monterey County, CA"	"06053"	137	27210	5.03
+	"Orange County, CA"	"06059"	506	153626	3.29
+	"Placer County, CA"	"06061"	58	18833	3.08
+	"Riverside County, CA"	"06065"	626	135663	4.61
+	"Sacramento County, CA"	"06067"	459	89452	5.13
+	"San Bernardino County, CA"	"06071"	679	129656	5.24
+	"San Diego County, CA"	"06073"	628	183680	3.42
+	"San Francisco County, CA"	"06075"	87	36345	2.39
+	"San Joaquin County, CA"	"06077"	234	48735	4.80
+	"San Luis Obispo County, CA"	"06079"	32	12025	2.66
+	"San Mateo County, CA"	"06081"	98	37096	2.64
+	"Santa Barbara County, CA"	"06083"	112	27325	4.10
+	"Santa Clara County, CA"	"06085"	271	94880	2.86
+	"Santa Cruz County, CA"	"06087"	34	10963	3.10
+	"Solano County, CA"	"06095"	111	24038	4.62
+	"Sonoma County, CA"	"06097"	66	22072	2.99
+	"Stanislaus County, CA"	"06099"	189	34950	5.41
+	"Tulare County, CA"	"06107"	182	33332	5.46
+	"Ventura County, CA"	"06111"	159	42338	3.76
+	"Unidentified Counties, CA"	"06999"	588	129180	4.55
+	"Adams County, CO"	"08001"	166	31368	5.29
+	"Arapahoe County, CO"	"08005"	164	37854	4.33
+	"Boulder County, CO"	"08013"	30	12179	2.46
+	"Denver County, CO"	"08031"	212	45189	4.69
+	"Douglas County, CO"	"08035"	73	19045	3.83
+	"El Paso County, CO"	"08041"	250	45535	5.49
+	"Jefferson County, CO"	"08059"	117	27284	4.29
+	"Larimer County, CO"	"08069"	66	15117	4.37
+	"Weld County, CO"	"08123"	98	23551	4.16
+	"Unidentified Counties, CO"	"08999"	288	55466	5.19
+	"Fairfield County, CT"	"09001"	195	50069	3.89
+	"Hartford County, CT"	"09003"	218	44192	4.93
+	"New Haven County, CT"	"09009"	205	42222	4.86
+	"New London County, CT"	"09011"	59	12435	4.74
+	"Unidentified Counties, CT"	"09999"	96	24702	3.89
+	"New Castle County, DE"	"10003"	191	30337	6.30
+	"Unidentified Counties, DE"	"10999"	139	22330	6.22
+	"District of Columbia, DC"	"11001"	250	41121	6.08
+	"Brevard County, FL"	"12009"	170	25976	6.54
+	"Broward County, FL"	"12011"	518	101819	5.09
+	"Collier County, FL"	"12021"	67	16813	3.99
+	"Duval County, FL"	"12031"	470	63263	7.43
+	"Escambia County, FL"	"12033"	154	18507	8.32
+	"Hillsborough County, FL"	"12057"	560	84985	6.59
+	"Lake County, FL"	"12069"	108	18306	5.90
+	"Lee County, FL"	"12071"	211	37397	5.64
+	"Leon County, FL"	"12073"	131	13918	9.41
+	"Manatee County, FL"	"12081"	110	18983	5.79
+	"Marion County, FL"	"12083"	119	18124	6.57
+	"Miami-Dade County, FL"	"12086"	686	143225	4.79
+	"Orange County, FL"	"12095"	455	81196	5.60
+	"Osceola County, FL"	"12097"	120	24259	4.95
+	"Palm Beach County, FL"	"12099"	380	74135	5.13
+	"Pasco County, FL"	"12101"	165	28062	5.88
+	"Pinellas County, FL"	"12103"	201	36331	5.53
+	"Polk County, FL"	"12105"	312	44265	7.05
+	"St. Lucie County, FL"	"12111"	81	17744	4.56
+	"Sarasota County, FL"	"12115"	77	14712	5.23
+	"Seminole County, FL"	"12117"	107	22400	4.78
+	"Volusia County, FL"	"12127"	133	24766	5.37
+	"Unidentified Counties, FL"	"12999"	1134	166977	6.79
+	"Chatham County, GA"	"13051"	130	18069	7.19
+	"Clayton County, GA"	"13063"	151	16952	8.91
+	"Cobb County, GA"	"13067"	233	43963	5.30
+	"DeKalb County, GA"	"13089"	307	49067	6.26
+	"Fulton County, GA"	"13121"	417	61282	6.80
+	"Gwinnett County, GA"	"13135"	308	54944	5.61
+	"Unidentified Counties, GA"	"13999"	2575	379956	6.78
+	"Honolulu County, HI"	"15003"	265	54380	4.87
+	"Unidentified Counties, HI"	"15999"	113	22285	5.07
+	"Ada County, ID"	"16001"	121	25363	4.77
+	"Unidentified Counties, ID"	"16999"	429	86661	4.95
+	"Cook County, IL"	"17031"	1514	264144	5.73
+	"DuPage County, IL"	"17043"	193	47925	4.03
+	"Kane County, IL"	"17089"	136	27726	4.91
+	"Lake County, IL"	"17097"	128	33137	3.86
+	"McHenry County, IL"	"17111"	72	15277	4.71
+	"Madison County, IL"	"17119"	65	13133	4.95
+	"St. Clair County, IL"	"17163"	113	13047	8.66
+	"Will County, IL"	"17197"	172	34376	5.00
+	"Winnebago County, IL"	"17201"	144	16117	8.93
+	"Unidentified Counties, IL"	"17999"	1114	179506	6.21
+	"Allen County, IN"	"18003"	189	25993	7.27
+	"Hamilton County, IN"	"18057"	81	19447	4.17
+	"Lake County, IN"	"18089"	181	26183	6.91
+	"Marion County, IN"	"18097"	587	70850	8.29
+	"St. Joseph County, IN"	"18141"	126	15953	7.90
+	"Unidentified Counties, IN"	"18999"	1500	239042	6.28
+	"Polk County, IA"	"19153"	168	32066	5.24
+	"Unidentified Counties, IA"	"19999"	678	149877	4.52
+	"Johnson County, KS"	"20091"	131	34416	3.81
+	"Sedgwick County, KS"	"20173"	223	32709	6.82
+	"Unidentified Counties, KS"	"20999"	634	104406	6.07
+	"Fayette County, KY"	"21067"	107	18488	5.79
+	"Jefferson County, KY"	"21111"	297	47959	6.19
+	"Unidentified Counties, KY"	"21999"	1204	194647	6.19
+	"Caddo Parish, LA"	"22017"	176	13880	12.68
+	"East Baton Rouge Parish, LA"	"22033"	222	27385	8.11
+	"Jefferson Parish, LA"	"22051"	155	26127	5.93
+	"Orleans Parish, LA"	"22071"	148	20180	7.33
+	"Unidentified Counties, LA"	"22999"	1362	191904	7.10
+	"Cumberland County, ME"	"23005"	65	13996	4.64
+	"Unidentified Counties, ME"	"23999"	263	44870	5.86
+	"Anne Arundel County, MD"	"24003"	168	33966	4.95
+	"Baltimore County, MD"	"24005"	274	46052	5.95
+	"Howard County, MD"	"24027"	74	15725	4.71
+	"Montgomery County, MD"	"24031"	252	56933	4.43
+	"Prince George's County, MD"	"24033"	357	54041	6.61
+	"Baltimore city, MD"	"24510"	311	35605	8.73
+	"Unidentified Counties, MD"	"24999"	512	94690	5.41
+	"Bristol County, MA"	"25005"	130	28205	4.61
+	"Essex County, MA"	"25009"	129	42515	3.03
+	"Hampden County, MA"	"25013"	127	23569	5.39
+	"Middlesex County, MA"	"25017"	221	79579	2.78
+	"Norfolk County, MA"	"25021"	92	34924	2.63
+	"Plymouth County, MA"	"25023"	90	26451	3.40
+	"Suffolk County, MA"	"25025"	155	41306	3.75
+	"Worcester County, MA"	"25027"	151	42444	3.56
+	"Unidentified Counties, MA"	"25999"	76	20433	3.72
+	"Genesee County, MI"	"26049"	170	21217	8.01
+	"Ingham County, MI"	"26065"	102	14152	7.21
+	"Kalamazoo County, MI"	"26077"	64	13248	4.83
+	"Kent County, MI"	"26081"	209	40411	5.17
+	"Macomb County, MI"	"26099"	226	43349	5.21
+	"Oakland County, MI"	"26125"	264	61919	4.26
+	"Ottawa County, MI"	"26139"	64	15469	4.14
+	"Washtenaw County, MI"	"26161"	83	15753	5.27
+	"Wayne County, MI"	"26163"	982	104056	9.44
+	"Unidentified Counties, MI"	"26999"	1086	180450	6.02
+	"Anoka County, MN"	"27003"	99	20120	4.92
+	"Dakota County, MN"	"27037"	80	24434	3.27
+	"Hennepin County, MN"	"27053"	340	72076	4.72
+	"Ramsey County, MN"	"27123"	167	32864	5.08
+	"Unidentified Counties, MN"	"27999"	753	166214	4.53
+	"Unidentified Counties, MS"	"28999"	1565	173236	9.03
+	"Greene County, MO"	"29077"	102	16328	6.25
+	"Jackson County, MO"	"29095"	323	42924	7.52
+	"St. Charles County, MO"	"29183"	78	20621	3.78
+	"St. Louis County, MO"	"29189"	291	51199	5.68
+	"St. Louis city, MO"	"29510"	161	17233	9.34
+	"Unidentified Counties, MO"	"29999"	1175	194539	6.04
+	"Unidentified Counties, MT"	"30999"	292	55606	5.25
+	"Douglas County, NE"	"31055"	260	39662	6.56
+	"Lancaster County, NE"	"31109"	110	18448	5.96
+	"Unidentified Counties, NE"	"31999"	360	64031	5.62
+	"Clark County, NV"	"32003"	654	123254	5.31
+	"Washoe County, NV"	"32031"	131	24792	5.28
+	"Unidentified Counties, NV"	"32999"	74	16661	4.44
+	"Hillsborough County, NH"	"33011"	77	20745	3.71
+	"Rockingham County, NH"	"33015"	30	13732	2.18
+	"Unidentified Counties, NH"	"33999"	107	25722	4.16
+	"Atlantic County, NJ"	"34001"	80	13737	5.82
+	"Bergen County, NJ"	"34003"	125	45013	2.78
+	"Burlington County, NJ"	"34005"	87	23024	3.78
+	"Camden County, NJ"	"34007"	179	30170	5.93
+	"Essex County, NJ"	"34013"	220	49309	4.46
+	"Gloucester County, NJ"	"34015"	66	14680	4.50
+	"Hudson County, NJ"	"34017"	122	45407	2.69
+	"Mercer County, NJ"	"34021"	102	20503	4.97
+	"Middlesex County, NJ"	"34023"	158	42285	3.74
+	"Monmouth County, NJ"	"34025"	85	31255	2.72
+	"Morris County, NJ"	"34027"	54	24515	2.20
+	"Ocean County, NJ"	"34029"	129	51115	2.52
+	"Passaic County, NJ"	"34031"	103	31343	3.29
+	"Somerset County, NJ"	"34035"	55	15893	3.46
+	"Union County, NJ"	"34039"	119	32933	3.61
+	"Unidentified Counties, NJ"	"34999"	151	33535	4.50
+	"Bernalillo County, NM"	"35001"	166	32126	5.17
+	"Unidentified Counties, NM"	"35999"	380	75061	5.06
+	"Albany County, NY"	"36001"	80	13874	5.77
+	"Bronx County, NY"	"36005"	400	84808	4.72
+	"Dutchess County, NY"	"36027"	43	13027	3.30
+	"Erie County, NY"	"36029"	278	45590	6.10
+	"Kings County, NY"	"36047"	558	167855	3.32
+	"Monroe County, NY"	"36055"	200	36798	5.44
+	"Nassau County, NY"	"36059"	187	68202	2.74
+	"New York County, NY"	"36061"	195	70207	2.78
+	"Onondaga County, NY"	"36067"	128	23224	5.51
+	"Orange County, NY"	"36071"	102	27670	3.69
+	"Queens County, NY"	"36081"	456	120510	3.78
+	"Richmond County, NY"	"36085"	99	24924	3.97
+	"Rockland County, NY"	"36087"	97	31910	3.04
+	"Suffolk County, NY"	"36103"	296	77984	3.80
+	"Westchester County, NY"	"36119"	153	49055	3.12
+	"Unidentified Counties, NY"	"36999"	976	181317	5.38
+	"Cumberland County, NC"	"37051"	262	25809	10.15
+	"Durham County, NC"	"37063"	103	20602	5.00
+	"Forsyth County, NC"	"37067"	170	22154	7.67
+	"Guilford County, NC"	"37081"	243	28993	8.38
+	"Mecklenburg County, NC"	"37119"	375	75431	4.97
+	"Wake County, NC"	"37183"	330	65253	5.06
+	"Unidentified Counties, NC"	"37999"	2543	363454	7.00
+	"Unidentified Counties, ND"	"38999"	229	49019	4.67
+	"Butler County, OH"	"39017"	159	21381	7.44
+	"Cuyahoga County, OH"	"39035"	505	64312	7.85
+	"Franklin County, OH"	"39049"	665	87062	7.64
+	"Hamilton County, OH"	"39061"	356	51133	6.96
+	"Lorain County, OH"	"39093"	100	15699	6.37
+	"Lucas County, OH"	"39095"	239	24066	9.93
+	"Montgomery County, OH"	"39113"	250	30331	8.24
+	"Stark County, OH"	"39151"	128	19512	6.56
+	"Summit County, OH"	"39153"	178	26970	6.60
+	"Unidentified Counties, OH"	"39999"	1865	300438	6.21
+	"Cleveland County, OK"	"40027"	82	13556	6.05
+	"Oklahoma County, OK"	"40109"	361	54623	6.61
+	"Tulsa County, OK"	"40143"	316	43287	7.30
+	"Unidentified Counties, OK"	"40999"	898	128770	6.97
+	"Clackamas County, OR"	"41005"	64	18632	3.43
+	"Lane County, OR"	"41039"	78	14854	5.25
+	"Marion County, OR"	"41047"	78	19607	3.98
+	"Multnomah County, OR"	"41051"	161	36289	4.44
+	"Washington County, OR"	"41067"	121	30071	4.02
+	"Unidentified Counties, OR"	"41999"	367	78035	4.70
+	"Allegheny County, PA"	"42003"	378	59377	6.37
+	"Berks County, PA"	"42011"	134	22527	5.95
+	"Bucks County, PA"	"42017"	92	27842	3.30
+	"Chester County, PA"	"42029"	126	27450	4.59
+	"Dauphin County, PA"	"42043"	109	16395	6.65
+	"Delaware County, PA"	"42045"	186	31337	5.94
+	"Erie County, PA"	"42049"	96	12871	7.46
+	"Lancaster County, PA"	"42071"	215	34717	6.19
+	"Lehigh County, PA"	"42077"	127	19453	6.53
+	"Luzerne County, PA"	"42079"	100	15908	6.29
+	"Montgomery County, PA"	"42091"	153	42159	3.63
+	"Northampton County, PA"	"42095"	51	13748	3.71
+	"Philadelphia County, PA"	"42101"	601	94830	6.34
+	"Westmoreland County, PA"	"42129"	81	14173	5.72
+	"York County, PA"	"42133"	105	23827	4.41
+	"Unidentified Counties, PA"	"42999"	1058	191203	5.53
+	"Providence County, RI"	"44007"	169	34326	4.92
+	"Unidentified Counties, RI"	"44999"	45	16322	2.76
+	"Charleston County, SC"	"45019"	150	24910	6.02
+	"Greenville County, SC"	"45045"	175	32677	5.36
+	"Horry County, SC"	"45051"	106	16551	6.40
+	"Lexington County, SC"	"45063"	102	16300	6.26
+	"Richland County, SC"	"45079"	167	22675	7.36
+	"Spartanburg County, SC"	"45083"	121	20821	5.81
+	"Unidentified Counties, SC"	"45999"	1196	153272	7.80
+	"Unidentified Counties, SD"	"46999"	391	56182	6.96
+	"Davidson County, TN"	"47037"	333	50758	6.56
+	"Hamilton County, TN"	"47065"	130	22290	5.83
+	"Knox County, TN"	"47093"	141	26808	5.26
+	"Rutherford County, TN"	"47149"	118	22233	5.31
+	"Shelby County, TN"	"47157"	502	60938	8.24
+	"Unidentified Counties, TN"	"47999"	1402	226498	6.19
+	"Bell County, TX"	"48027"	220	30150	7.30
+	"Bexar County, TX"	"48029"	813	130687	6.22
+	"Brazoria County, TX"	"48039"	108	23369	4.62
+	"Cameron County, TX"	"48061"	159	29538	5.38
+	"Collin County, TX"	"48085"	284	63174	4.50
+	"Dallas County, TX"	"48113"	1169	182366	6.41
+	"Denton County, TX"	"48121"	258	55888	4.62
+	"El Paso County, TX"	"48141"	269	55107	4.88
+	"Fort Bend County, TX"	"48157"	237	46405	5.11
+	"Galveston County, TX"	"48167"	106	19468	5.44
+	"Harris County, TX"	"48201"	1805	321945	5.61
+	"Hidalgo County, TX"	"48215"	339	68715	4.93
+	"Jefferson County, TX"	"48245"	134	15744	8.51
+	"Lubbock County, TX"	"48303"	104	20358	5.11
+	"Montgomery County, TX"	"48339"	180	42003	4.29
+	"Nueces County, TX"	"48355"	126	21328	5.91
+	"Tarrant County, TX"	"48439"	825	136892	6.03
+	"Travis County, TX"	"48453"	306	80102	3.82
+	"Webb County, TX"	"48479"	118	21891	5.39
+	"Williamson County, TX"	"48491"	147	40379	3.64
+	"Unidentified Counties, TX"	"48999"	2932	504789	5.81
+	"Davis County, UT"	"49011"	108	23672	4.56
+	"Salt Lake County, UT"	"49035"	381	73797	5.16
+	"Utah County, UT"	"49049"	273	60567	4.51
+	"Unidentified Counties, UT"	"49999"	405	71829	5.64
+	"Unidentified Counties, VT"	"50999"	105	25921	4.05
+	"Chesterfield County, VA"	"51041"	113	20410	5.54
+	"Fairfax County, VA"	"51059"	245	61868	3.96
+	"Henrico County, VA"	"51087"	105	18384	5.71
+	"Loudoun County, VA"	"51107"	85	23624	3.60
+	"Prince William County, VA"	"51153"	162	31126	5.20
+	"Virginia Beach city, VA"	"51810"	142	25409	5.59
+	"Unidentified Counties, VA"	"51999"	1962	292086	6.72
+	"Clark County, WA"	"53011"	136	27663	4.92
+	"King County, WA"	"53033"	449	115527	3.89
+	"Kitsap County, WA"	"53035"	62	13940	4.45
+	"Pierce County, WA"	"53053"	287	54085	5.31
+	"Snohomish County, WA"	"53061"	183	48691	3.76
+	"Spokane County, WA"	"53063"	143	29191	4.90
+	"Thurston County, WA"	"53067"	74	14914	4.96
+	"Unidentified Counties, WA"	"53999"	575	110369	5.21
+	"Unidentified Counties, WV"	"54999"	574	85078	6.75
+	"Dane County, WI"	"55025"	132	27911	4.73
+	"Milwaukee County, WI"	"55079"	463	58775	7.88
+	"Waukesha County, WI"	"55133"	81	18741	4.32
+	"Unidentified Counties, WI"	"55999"	1060	196437	5.40
+	"Unidentified Counties, WY"	"56999"	151	30493	4.95
+"Total"			100293	18170648	5.52
+"---"
+"Dataset: Linked Birth / Infant Death Records, 2017-2024 Expanded"
+"Query Parameters:"
+"Year of Death: 2020; 2021; 2022; 2023; 2024"
+"Group By: County"
+"Show Totals: True"
+"Show Zero Values: False"
+"Show Suppressed: False"
+"Calculate Rates Per: 1,000"
+"---"
+"Help: See http://wonder.cdc.gov/wonder/help/lbd-expanded.html for more information."
+"---"
+"Query Date: Oct 16, 2026 12:33:43 PM"
+"---"
+"Suggested Citation: Centers for Disease Control and Prevention, National Center for Health Statistics. National Vital Statistics"
+"System, Linked Birth / Infant Deaths on CDC WONDER Online Database. Data are from the Linked Birth / Infant Deaths Records"
+"2017-2024, as compiled from data provided by the 57 vital statistics jurisdictions through the Vital Statistics Cooperative"
+"Program. Accessed at http://wonder.cdc.gov/lbd-current-expanded.html on Oct 16, 2026 12:33:43 PM"
+"---"
+Caveats:
+"1. Infant deaths are weighted so numbers may not exactly add to totals due to rounding. More information:"
+"http://wonder.cdc.gov/wonder/help/lbd-expanded.html#WeightFactors-Totals."
+"2. Note that there may be slight differences in the number of infant deaths when comparing the Linked Birth / Death Records to"
+"the other vital statistics. More information: http://wonder.cdc.gov/wonder/help/lbd-expanded.html#Weight Factors."
+"3. County-level data are shown only for counties with populations of 250,000 persons or more. Data for all counties with fewer"
+"than 250,000 persons within a state are combined together under the label ""Unidentified Counties."""
+"4. The independent city of Baltimore, Maryland (FIPS code 24510) is reported separately from Baltimore county (FIPS code 24005)."
+"5. The independent city of St. Louis, Missouri (FIPS code 29510) is reported separately from St. Louis county (FIPS code 29189)."
+"6. Bronx, New York (FIPS code 36005) represents Bronx Borough, New York City."
+"7. Kings county, New York (FIPS code 36047) represents Brooklyn Borough, New York City."
+"8. New York county, New York (FIPS code 36061) represents Manhattan Borough, New York City."
+"9. Queens, New York (FIPS code 36081) represents Queens Borough, New York City."
+"10. Richmond county, New York (FIPS code 36085) represents Staten Island Borough, New York City."
