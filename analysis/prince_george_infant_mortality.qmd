@@ -1,0 +1,17 @@
+---
+title: "prince_george_infant_mortality"
+format: html
+editor: visual
+---
+
+# Setup
+```{r}
+# turn off scientific notation
+options(scipen = 999)
+
+# load proprietary BB Functions
+source('functions/fxns.R')
+
+# load Packages
+library(tidyverse)
+```
