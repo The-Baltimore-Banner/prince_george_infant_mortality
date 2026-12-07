@@ -4,19 +4,19 @@
 
 - [Overview](#overview)
 - [Methodology](#method)
-- [Data] (#data)
+- [Data](#data)
 - [License](#license)
 
 <a id="overview"></a>
 
 ## Overview
 
-<p id="data">The data and analysis in this repository is for The Baltimore Banner's story on infant deaths in Prince George's County, Maryland.</p>
+<a id="overview"></a>The data and analysis in this repository is for The Baltimore Banner's story on infant deaths in Prince George's County, Maryland.</p>
 
 
 ## Methodology
 
-<p id="limitations">The Banner analyzed county-level infant mortality data from 2020-2024 obtained from the Centers for Disease Control and Prevention. The dataset included infant deaths and live births in 345 counties across the country, including Prince George’s County. The CDC did not release data for counties where one to nine deaths were reported in that five-year time frame. The agency’s other suppression criteria can be found <a href='https://wonder.cdc.gov/wonder/help/lbd-expanded.html'>here</a>. 
+<a id="method"></a>The Banner analyzed county-level infant mortality data from 2020-2024 obtained from the Centers for Disease Control and Prevention. The dataset included infant deaths and live births in 345 counties across the country, including Prince George’s County. The CDC did not release data for counties where one to nine deaths were reported in that five-year time frame. The agency’s other suppression criteria can be found <a href='https://wonder.cdc.gov/wonder/help/lbd-expanded.html'>here</a>. 
 
 The infant mortality rate is defined as the number of infant deaths per 1,000 live births; stillbirths are not included in infant mortality statistics. Babies who are born alive but do not live to see their first birthday are counted as infant deaths in the data. 
 
@@ -37,7 +37,7 @@ In order to dig deeper into infant mortality rates in Prince George’s County, 
 
 ## Data
 
-Data from CDC Wonder, the Census Bureau, IPUMS and the Maryland Department of Health Vital Statistics Administration are all available in the data folder. State hospital records are not, in accordance with the The Banner's data use agreement with the HSCRC.
+<a id="data"></a>Data from CDC Wonder, the Census Bureau, IPUMS and the Maryland Department of Health Vital Statistics Administration are all available in the data folder. State hospital records are not, in accordance with the The Banner's data use agreement with the HSCRC.
 
 ## License
 
